@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella's Kitchen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">🍽</span>
+        <div class="logo-text">
+          <span class="logo-name">Bella's</span>
+          <span class="logo-sub">Kitchen</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="cart-nav-btn" id="cartNavBtn" aria-label="Keranjang Belanja">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="cart-nav-badge" id="cartNavBadge">0</span>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Welcome to Bella's Kitchen</p>
+      <h1 class="hero-title">Delicious Food,<br /><span>Happy Moments</span></h1>
+      <p class="hero-desc">Nikmati cita rasa terbaik dengan bahan-bahan segar pilihan,<br />diracik dengan cinta oleh chef berpengalaman kami.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant Interior" />
+          </div>
+          <div class="about-img-small">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=300&q=80" alt="Food" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-num">8+</span>
+            <span class="badge-text">Years of<br/>Experience</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">Tentang Bella's Kitchen</h2>
+          <p class="about-desc">
+            Bella's Kitchen adalah restoran yang didirikan dengan penuh passion untuk menghadirkan pengalaman kuliner yang tak terlupakan. Setiap hidangan kami dibuat dari bahan-bahan segar pilihan yang diproses secara higienis.
+          </p>
+          <p class="about-desc">
+            Kami percaya bahwa makanan yang lezat adalah perpaduan antara resep terbaik, bahan berkualitas, dan sentuhan cinta dari dapur kami langsung ke meja Anda. Nikmati atmosfer yang nyaman dan pelayanan yang hangat di setiap kunjungan Anda.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <i class="fas fa-leaf"></i>
+              <div>
+                <strong>Bahan Segar</strong>
+                <p>Dipilih langsung setiap hari</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-award"></i>
+              <div>
+                <strong>Kualitas Terjamin</strong>
+                <p>Standar kebersihan tertinggi</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-heart"></i>
+              <div>
+                <strong>Dibuat dengan Cinta</strong>
+                <p>Resep otentik turun-temurun</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Our Specialties</p>
+        <h2 class="section-title">Menu Kami</h2>
+        <p class="section-desc">Temukan berbagai pilihan hidangan lezat yang siap memanjakan selera Anda</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Menu</button>
+        <button class="filter-btn" data-filter="main">Main Course</button>
+        <button class="filter-btn" data-filter="appetizer">Appetizer</button>
+        <button class="filter-btn" data-filter="dessert">Dessert</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="menu-card" data-category="main">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1432139509613-5c4255815697?w=400&q=80" alt="Chicken Steak" />
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Main Course</div>
+            <h3 class="card-name">Chicken Steak</h3>
+            <p class="card-desc">Dada ayam panggang juicy dengan saus mushroom creamy, disajikan dengan mashed potato dan sayuran segar.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 45.000</span>
+              <button class="card-btn" data-name="Chicken Steak" data-price="45000" data-img="https://images.unsplash.com/photo-1432139509613-5c4255815697?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="main">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80" alt="Beef Burger" />
+            <span class="card-badge popular">Popular</span>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Main Course</div>
+            <h3 class="card-name">Beef Burger</h3>
+            <p class="card-desc">Burger daging sapi premium dengan keju cheddar, selada segar, tomat, dan saus spesial rumah kami.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 35.000</span>
+              <button class="card-btn" data-name="Beef Burger" data-price="35000" data-img="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="main">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&q=80" alt="Spaghetti Carbonara" />
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Main Course</div>
+            <h3 class="card-name">Spaghetti Carbonara</h3>
+            <p class="card-desc">Pasta spaghetti dengan saus krim lembut, bacon crispy, keju parmesan, dan taburan black pepper aromatik.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 40.000</span>
+              <button class="card-btn" data-name="Spaghetti Carbonara" data-price="40000" data-img="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="appetizer">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80" alt="French Fries" />
+          </div>
+          <div class="card-body">
+            <div class="card-category">Appetizer</div>
+            <h3 class="card-name">French Fries</h3>
+            <p class="card-desc">Kentang goreng renyah keemasan dengan taburan garam himalaya, disajikan bersama saus tomat dan mayones.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 20.000</span>
+              <button class="card-btn" data-name="French Fries" data-price="20000" data-img="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="dessert">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80" alt="Chocolate Cake" />
+            <span class="card-badge">New</span>
+          </div>
+          <div class="card-body">
+            <div class="card-category">Dessert</div>
+            <h3 class="card-name">Chocolate Cake</h3>
+            <p class="card-desc">Kue coklat lapis lembut dengan frosting ganache premium, dihiasi coklat serut dan buah segar pilihan.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 25.000</span>
+              <button class="card-btn" data-name="Chocolate Cake" data-price="25000" data-img="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Iced Coffee" />
+          </div>
+          <div class="card-body">
+            <div class="card-category">Drinks</div>
+            <h3 class="card-name">Iced Coffee</h3>
+            <p class="card-desc">Kopi arabika pilihan diseduh dingin dengan susu segar, menghasilkan perpaduan rasa yang kaya dan menyegarkan.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 18.000</span>
+              <button class="card-btn" data-name="Iced Coffee" data-price="18000" data-img="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&q=80" alt="Fresh Orange Juice" />
+          </div>
+          <div class="card-body">
+            <div class="card-category">Drinks</div>
+            <h3 class="card-name">Fresh Orange Juice</h3>
+            <p class="card-desc">Jus jeruk segar diperas langsung dari buah jeruk pilihan, kaya vitamin C dan tanpa tambahan gula buatan.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 20.000</span>
+              <button class="card-btn" data-name="Fresh Orange Juice" data-price="20000" data-img="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="appetizer">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Garden Salad" />
+          </div>
+          <div class="card-body">
+            <div class="card-category">Appetizer</div>
+            <h3 class="card-name">Garden Salad</h3>
+            <p class="card-desc">Salad segar dengan campuran sayuran hijau, tomat cherry, timun, dan dressing Caesar homemade yang lezat.</p>
+            <div class="card-footer">
+              <span class="card-price">Rp 22.000</span>
+              <button class="card-btn" data-name="Garden Salad" data-price="22000" data-img="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80">
+                <i class="fas fa-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS SECTION ===== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">5000+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Menu Items</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">8+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">4.9★</span>
+          <span class="stat-label">Customer Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Hubungi Kami</h2>
+        <p class="section-desc">Kami siap melayani Anda dengan sepenuh hati</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-detail">
+              <h4>Alamat</h4>
+              <p>Jl. Kuliner Indah No. 12, Tangerang, Banten, Indonesia</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="contact-detail">
+              <h4>WhatsApp</h4>
+              <p>+62 812-3456-7890</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-detail">
+              <h4>Jam Operasional</h4>
+              <p>Setiap Hari: 10.00 – 22.00 WIB</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+            <div class="contact-detail">
+              <h4>Instagram</h4>
+              <p>@bellaskitchen.id</p>
+            </div>
+          </div>
+          <a href="https://wa.me/6281234567890?text=Halo%20Bella's%20Kitchen!%20Saya%20ingin%20memesan." target="_blank" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+          </a>
+        </div>
+        <div class="contact-map">
+          <div class="map-placeholder">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Restaurant" />
+            <div class="map-overlay">
+              <i class="fas fa-utensils"></i>
+              <p>Bella's Kitchen</p>
+              <span>Tangerang, Banten</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">🍽</span>
+            <div class="logo-text">
+              <span class="logo-name">Bella's</span>
+              <span class="logo-sub">Kitchen</span>
+            </div>
+          </div>
+          <p>Menghadirkan cita rasa terbaik dengan bahan segar dan pelayanan penuh kehangatan sejak 2016.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Menu Favorit</h4>
+          <ul>
+            <li><a href="#">Chicken Steak</a></li>
+            <li><a href="#">Beef Burger</a></li>
+            <li><a href="#">Spaghetti Carbonara</a></li>
+            <li><a href="#">Chocolate Cake</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <p><i class="fas fa-map-marker-alt"></i> Jl. Kuliner Indah No. 12, Tangerang</p>
+          <p><i class="fab fa-whatsapp"></i> +62 812-3456-7890</p>
+          <p><i class="fas fa-clock"></i> 10.00 – 22.00 WIB</p>
+          <p><i class="fab fa-instagram"></i> @bellaskitchen.id</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Bella's Kitchen. All rights reserved. Made with <span>❤</span> for food lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CHATBOT ===== -->
+  <div class="chatbot-wrapper">
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">🍽</div>
+          <div>
+            <h4>Bella Assistant</h4>
+            <span class="chat-status"><span class="status-dot"></span> Online</span>
+          </div>
+        </div>
+        <button class="chat-close" id="chatClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          <div class="msg-bubble">
+            Halo! 👋 Selamat datang di <strong>Bella's Kitchen</strong>!<br/>
+            Saya Bella Assistant, siap membantu Anda. Ada yang bisa saya bantu hari ini?
+          </div>
+        </div>
+        <div class="quick-questions" id="quickQuestions">
+          <button class="quick-btn" onclick="sendQuick('Lihat Menu')">🍽 Lihat Menu</button>
+          <button class="quick-btn" onclick="sendQuick('Cek Harga')">💰 Cek Harga</button>
+          <button class="quick-btn" onclick="sendQuick('Rekomendasi Makanan')">⭐ Rekomendasi</button>
+          <button class="quick-btn" onclick="sendQuick('Jam Operasional')">🕐 Jam Buka</button>
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Ketik pesan Anda..." />
+        <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+    <button class="chat-toggle" id="chatToggle">
+      <i class="fas fa-comment-dots" id="chatIcon"></i>
+      <span class="chat-notif">1</span>
+    </button>
+  </div>
+
+  <!-- ===== TOAST NOTIFICATION ===== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastText">Item ditambahkan ke keranjang!</span>
+  </div>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <div class="cart-drawer-title">
+        <i class="fas fa-shopping-basket"></i>
+        <h3>Keranjang Belanja</h3>
+      </div>
+      <button class="cart-drawer-close" id="cartDrawerClose"><i class="fas fa-times"></i></button>
+    </div>
+
+    <!-- Cart Items -->
+    <div class="cart-items-wrap" id="cartItemsWrap">
+      <!-- filled by JS -->
+    </div>
+
+    <!-- Cart Empty State -->
+    <div class="cart-empty" id="cartEmpty">
+      <div class="cart-empty-icon">🛒</div>
+      <p>Keranjang Anda masih kosong</p>
+      <span>Tambahkan menu favorit Anda!</span>
+    </div>
+
+    <!-- Cart Footer -->
+    <div class="cart-drawer-footer" id="cartFooter">
+      <div class="cart-clear-row">
+        <span class="cart-item-count" id="cartItemCount">0 item</span>
+        <button class="cart-clear-btn" id="cartClearBtn">
+          <i class="fas fa-trash-alt"></i> Kosongkan
+        </button>
+      </div>
+      <div class="cart-total-row">
+        <span>Total Pembayaran</span>
+        <span class="cart-total-price" id="cartTotalPrice">Rp 0</span>
+      </div>
+      <button class="btn-checkout" id="btnCheckout">
+        <i class="fas fa-credit-card"></i> Checkout / Bayar Sekarang
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===== CHECKOUT MODAL ===== -->
+  <div class="modal-overlay" id="checkoutOverlay">
+    <div class="checkout-modal" id="checkoutModal">
+      <div class="checkout-modal-header">
+        <h3><i class="fas fa-receipt"></i> Konfirmasi Pesanan</h3>
+        <button class="modal-close-x" id="checkoutClose"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="checkout-modal-body">
+
+        <!-- Order Summary -->
+        <div class="checkout-section">
+          <h4 class="checkout-section-title">Ringkasan Pesanan</h4>
+          <div class="checkout-order-list" id="checkoutOrderList"></div>
+          <div class="checkout-total-row">
+            <span>Total</span>
+            <strong id="checkoutTotal">Rp 0</strong>
+          </div>
+        </div>
+
+        <!-- Customer Info -->
+        <div class="checkout-section">
+          <h4 class="checkout-section-title">Data Pemesan</h4>
+          <div class="form-group">
+            <label for="inputName">Nama Pemesan <span class="required">*</span></label>
+            <input type="text" id="inputName" placeholder="Contoh: Bella Santoso" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="inputNote">No. Meja / Catatan</label>
+            <input type="text" id="inputNote" placeholder="Contoh: Meja 5 / Dine-in / Take Away" autocomplete="off" />
+          </div>
+        </div>
+
+        <!-- Payment Method -->
+        <div class="checkout-section">
+          <h4 class="checkout-section-title">Metode Pembayaran</h4>
+          <div class="payment-methods">
+            <label class="payment-option" id="pmCash">
+              <input type="radio" name="payment" value="cash" checked />
+              <div class="payment-card">
+                <span class="pm-icon">💵</span>
+                <div>
+                  <strong>Cash</strong>
+                  <small>Bayar di Kasir</small>
+                </div>
+                <i class="fas fa-check-circle pm-check"></i>
+              </div>
+            </label>
+            <label class="payment-option" id="pmQris">
+              <input type="radio" name="payment" value="qris" />
+              <div class="payment-card">
+                <span class="pm-icon">📱</span>
+                <div>
+                  <strong>QRIS</strong>
+                  <small>Scan & Pay</small>
+                </div>
+                <i class="fas fa-check-circle pm-check"></i>
+              </div>
+            </label>
+            <label class="payment-option" id="pmTransfer">
+              <input type="radio" name="payment" value="transfer" />
+              <div class="payment-card">
+                <span class="pm-icon">🏦</span>
+                <div>
+                  <strong>Transfer Bank</strong>
+                  <small>Via ATM / M-Banking</small>
+                </div>
+                <i class="fas fa-check-circle pm-check"></i>
+              </div>
+            </label>
+          </div>
+
+          <!-- QRIS Detail -->
+          <div class="payment-detail" id="detailQris">
+            <div class="qris-box">
+              <div class="qris-frame">
+                <div class="qris-inner">
+                  <div class="qr-grid">
+                    <div class="qr-corner tl"></div><div class="qr-corner tr"></div>
+                    <div class="qr-logo">🍽</div>
+                    <div class="qr-corner bl"></div><div class="qr-corner br"></div>
+                  </div>
+                </div>
+              </div>
+              <p class="qris-name"><strong>Bella's Kitchen</strong></p>
+              <p class="qris-hint">Scan QR Code menggunakan aplikasi dompet digital Anda</p>
+              <div class="qris-apps">
+                <span>GoPay</span><span>OVO</span><span>Dana</span><span>ShopeePay</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Transfer Detail -->
+          <div class="payment-detail" id="detailTransfer">
+            <div class="transfer-box">
+              <p class="transfer-label">Transfer ke rekening berikut:</p>
+              <div class="bank-row">
+                <span class="bank-logo bca">BCA</span>
+                <div>
+                  <strong class="bank-num">1234 5678 90</strong>
+                  <small>a.n. Bella's Kitchen</small>
+                </div>
+                <button class="copy-btn" onclick="copyRek()"><i class="fas fa-copy"></i></button>
+              </div>
+              <div class="bank-row">
+                <span class="bank-logo bni">BNI</span>
+                <div>
+                  <strong class="bank-num">0987 6543 21</strong>
+                  <small>a.n. Bella's Kitchen</small>
+                </div>
+                <button class="copy-btn" onclick="copyRek2()"><i class="fas fa-copy"></i></button>
+              </div>
+              <p class="transfer-note">⚠️ Mohon transfer sesuai total tagihan. Simpan bukti transfer Anda.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="checkout-modal-footer">
+        <button class="btn-back-cart" id="btnBackCart"><i class="fas fa-arrow-left"></i> Kembali</button>
+        <button class="btn-confirm-pay" id="btnConfirmPay">
+          <i class="fas fa-check"></i> Konfirmasi Pembayaran
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== RECEIPT MODAL ===== -->
+  <div class="modal-overlay" id="receiptOverlay">
+    <div class="receipt-modal" id="receiptModal">
+      <div class="receipt-header">
+        <div class="receipt-logo">🍽</div>
+        <h3>Bella's Kitchen</h3>
+        <p class="receipt-sub">Pesanan Berhasil Diproses!</p>
+        <div class="receipt-status"><i class="fas fa-check-circle"></i> Konfirmasi Diterima</div>
+      </div>
+      <div class="receipt-body" id="receiptBody">
+        <!-- filled by JS -->
+      </div>
+      <div class="receipt-footer">
+        <p>Terima kasih telah memesan di <strong>Bella's Kitchen</strong> 🙏</p>
+        <button class="btn-receipt-close" id="btnReceiptClose">
+          <i class="fas fa-home"></i> Selesai
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script src="chatbot.js" defer></script>
+</body>
+</html>
