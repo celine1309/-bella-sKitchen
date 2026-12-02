@@ -41,7 +41,7 @@ const LANGFLOW_URL = 'http://localhost:7860/api/v1/run/01394247-3d82-4673-a15a-5
 // Biarkan kosong ('') jika Langflow dijalankan tanpa autentikasi
 // (Auto Login ON atau LANGFLOW_AUTO_LOGIN=true).
 // JANGAN commit nilai nyata ke repository publik.
-const API_KEY = 'sk-j4lcP5iyjm2j1hf7ZdhD_xGgUcuPzN50R0CQp1wk3nY';
+const API_KEY = '';
 
 // Session ID unik per kunjungan — menjaga konteks percakapan di Langflow
 const SESSION_ID = generateUUID();
